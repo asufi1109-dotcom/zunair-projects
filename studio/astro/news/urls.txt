@@ -1,0 +1,6 @@
+soar https://news.cgtn.com/news/2026-11-25/Shenzhou-24-soars-into-space-1Sm1KTohrDa/p.html
+sendoff https://news.cgtn.com/news/2026-11-25/China-sends-off-Shenzhou-24-astronauts-1SlLFwQO57a/p.html
+launchpad https://news.cgtn.com/news/2026-11-24/Muhammad-Zeeshan-Ali-The-mission-is-not-finish-line-but-launch-pad-1Sko0Co4aGc/p.html
+success http://news.cgtn.com/news/2026-11-25/China-successfully-launches-Shenzhou-24-crewed-spacecraft-1SlLgRH7ZoA/p.html
+unveil https://news.cgtn.com/news/2026-11-24/China-unveils-Shenzhou-24-crew-including-first-foreign-astronaut-1SkjS0WdRJe/p.html
+friend https://news.cgtn.com/news/2026-11-24/Pakistani-astronaut-to-China-s-space-station-praises-friendship-1SkvG2JEFyg/p.html

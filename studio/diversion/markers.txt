@@ -1,0 +1,2 @@
+Subscribe: c01 end, c07 end, mid c04 (overlay only), c10 end
+Chapters c01..c10 titles in script_chapters.json (on-screen only, never in TTS)

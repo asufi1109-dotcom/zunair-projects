@@ -1,0 +1,19 @@
+# Fish video sources (fetched 2026-11-20)
+- Xinhua 2026-11-06 Alaer oysters: https://english.news.cn/20261106/5805cfb64bfd4964bb5a742a62c4b435/c.html
+- China Daily 2026-11-05 Alar desert crabs: https://www.chinadaily.com.cn/a/202611/05/WS6aec2281e4b03ebf8519a84e.html
+- People's Daily 2025-07-31 Xinjiang aquaculture/salmon: https://en.people.cn/n3/2025/0731/c90000-20347449.html
+- Minsheng Weekly (people.com.cn) 2025-11 Wang Huan team 120 days, 20k yuan/mu: https://paper.people.com.cn/mszk/pc/content/202511/10/content_30115552.html
+- chinaxinjiang.cn 2026-04-22 Turpan cold water: https://eng.chinaxinjiang.cn/2026/04/22/4b5eb71334824e8683589f5749f4dda2.html
+- ts.cn 2026-11-18 Taklimakan Qiemo/Wushi: http://english.ts.cn/system/2026/11/18/037024276.shtml
+- chinanews 2025-09-01 Hotan shrimp: http://www.xj.chinanews.com.cn/xinjiang/2025-09-01/detail-iheuvhwc8178556.shtml
+- Xinhua 2025-10-28 Gansu Jingtai: https://english.news.cn/20251028/c6128ab9b5354dceb9474788bc18e545/c.html
+- MOA China 2026-09-09 aquaculture 63.26 Mt 2025: https://english.moa.gov.cn/news_522/202609/t20260910_301633.html
+- China 1.5bn mu saline land: http://en.people.cn/n3/2023/0606/c98649-20028260.html ; 6.9亿亩 saline water: engineering.org.cn 2016
+- Pakistan per capita 2 kg vs 20.5: https://pc.gov.pk/uploads/pub/blue-economy-2026.pdf
+- Arab News 2025-09-05 $465m FY25, $600m target: https://www.arabnews.pk/pakistan/pakistan-targets-600-million-in-seafood-exports-with-china-partnerships-aquaculture-push-2614236
+- Arab News 2025-04-16 COPHC Gwadar plan; Nation 2024-06-07 Shenzhen MoU; PID 2024-10-29 Qingdao B2B (45+28 cos)
+- Dawn 2024-09-27 Muzaffargarh pilot, 100k acres, $1bn; INP 2025-02-14 120 t in 104 days
+- Dawn 2026-04-21 Sargodha/Aliwala/Shahgarh estates: https://www.dawn.com/news/1993578
+- Radio Pakistan 2026-07-17 3,500 acres, 10,500 t, Rs7.8bn: https://www.radio.gov.pk/17-07-2026/pms-task-force-on-maritime-reforms-taking-steps-to-promote-shrimp-farming
+- WorldFish: 11.1m acres suitable saline aquaculture, 40k ha abandoned/yr, Sindh 78% saline GW
+- SECMC Gorano (2018, 100k fingerlings, 8-9 months; ~70,000 kg distributed) + Dawn 2024-12-08 contamination complaints; PRIED 2022: 12 villages

@@ -1,0 +1,18 @@
+# Gwadar airport + free zone sources (fetched 2026-11-22)
+- PAA fact sheet: NGIA completed at Rs55bn (Tribune 2026-08-10, Business Recorder 2026-08-09)
+- Wikipedia NGIA (rev 2026-10-25): inaugurated 14 Oct 2024 (Shehbaz + Li Qiang), commercial ops 20 Jan 2025, PIA PK-503 46 pax; runway 3,658 m x 45 m, A380/747-8; 17 km2 (~4,300 acres), largest in Pakistan by area; Gorandani 26 km from old airport; first intl flight Muscat 10 Jan 2025; air-cargo building construction began 3 Dec 2025; foundation stone 29 Mar 2019; CCCC contractor; Gwadar pop ~90,000; grant mostly China (67%) + Oman
+- Gwadarpost 2026-10-16: South Air 2 flights/week since July (Thu KHI-GWD, Sat via Quetta), schedule through 31 Oct; PSO temporary refuelling Feb/Mar 2026
+- Gwadarpost 2026-09-03 / Daily CPEC 2026-07-22: South Air first commercial flight 22 July 2026, 54 passengers
+- PSDP 2026-27: Rs2.55bn NGIA, Rs6.5bn M-8 Hoshab-Awaran-Khuzdar, Rs400m land for Gwadar-Besima-Jacobabad rail (INP/Nation 2026-06-16)
+- Free zone: 2,281 acres, phase-1 60 acres done, 46 enterprises registered, 3 in production, phase-2 2,221 acres from July 2021 (CPEC Secretariat via Daily CPEC 2026-11-04)
+- Incentives: 23-yr tax holiday, 99-yr leases, duty/sales-tax-free machinery, one window (Senate briefing Feb 2026, via gwadarpost 2026-10-03)
+- Port: MV Bi Jia Shan 24 May 2026, 53,277 t steel billets, 12.8 m draft, diverted from Sohar; MV Shu Long 4 May 2026 16,077 t transshipment (diverted from Kuwait); 10 berthed vessels 194,304 t Mar-Jul 2026 (Daily CPEC 2026-11-04)
+- Hangeng donkey plant (North Free Zone, $50m): 81 t exported 5 Oct 2026, 3x27 t, by sea (Daily CPEC 2026-10-10); 150,000 donkeys/yr quota (INP 2026-08-13 for Shahzad & Shao)
+- Shahzad & Shao farm: groundbreaking 18/19 Oct 2026, 16,500 m2, ~52m yuan, ~120 jobs (INP 2026-10-20)
+- Seafood park MoU $50m, Hangeng Trade + Master Lap (Australia), construction within 6 months, phase-1 ops June 2028 (Daily Independent 2026-07-14)
+- RMB->PKR direct conversion in both free zones (Nation 2026-08-30)
+- Saudi delegation Nov 2026; port 200,000 TEU/yr capacity (WE News 2026-11-09)
+- Barrick interest in mineral processing in Karachi & Gwadar, 13 Nov 2026 (Dawn)
+- LNG terminal proposal $3-4bn, 35 bcf, 125 acres; >$10bn of proposals discussed, not signed (Beijing seminar Jul 2026, via gwadarpost)
+- Challenges: Planning Commission Blue Economy 2026 (cargo negligible after short-term govt cargo; security, water, power); Balochistan P&D report FY2025-26 (free zone registrations not converted to operations); 1.2 MGD desalination plant completed; East Bay Expressway completed 3 Jun 2022
+- China-Pakistan joint statement 26 May 2026: develop Gwadar as regional connectivity hub; Action Plan 2025-29 calls for NGIA-port coordination
